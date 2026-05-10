@@ -1,0 +1,8 @@
+{
+  "name": "simple-waitlist-page",
+  "module": "server.ts",
+  "type": "module",
+  "dependencies": {
+    "bun:sqlite": "*"
+  }
+}
